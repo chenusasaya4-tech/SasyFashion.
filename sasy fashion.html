@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaSy Fashion</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #808080;
+            padding: 30px;
+            text-align: center;
+            color: Cornsilk;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background-image:  url(Images/jungkook_3840x2160_xtrafondos.com.jpg) ;
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            background-color: #001f3f;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 40px 20px;
+            background-color: #fff;
+        }
+
+        .product {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 250px;
+            margin: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .product:hover {
+            transform: scale(1.05);
+        }
+
+        .product img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .product-details {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-details h3 {
+            margin: 10px 0;
+            font-size: 1.2em;
+        }
+
+        .product-details p {
+            margin: 10px 0;
+            color: #888;
+        }
+
+        .buy-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #111;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .buy-btn:hover {
+            background-color: #333;
+        }
+
+        footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sasy Fashion</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Sasy Fashion</h2>
+</section>
+
+<section class="products" id="products">
+    <div class="product">
+        <img src=  "Images/marlon-alves-A0mSSCEVh9A-unsplash.jpg" =1749815533&width=700" alt="Product 1" />
+        <div class="product-details">
+            <h3>Stylish T-Shirt</h3>
+            <p>Rs.4999</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product">
+        <img src="Images/globaldsio-it-solution-UsaDSjcDzWw-unsplash.jpg" alt="Product 2" />
+        <div class="product-details">
+            <h3>Elegant Dress</h3>
+            <p>Rs.2999</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product">
+        <img src="Images/tuananh-blue-2Xqp91-ikUA-unsplash.jpg" alt="Product 3" />
+        <div class="product-details">
+            <h3>Casual Jeans</h3>
+            <p>Rs.3999</p>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" style="padding:40px; background:#a2b5c8; text-align:center;">
+    <h2>About Sasy Fashion</h2>
+    <p>Your ultimate destination for trendy and stylish clothing. Quality, comfort, and fashion all in one place.</p>
+</section>
+
+<section id="contact" style="padding:40px;text-align:center;">
+    <h2>Contact Us</h2>
+    <p>Email: Sasyfashion@gmail.com</p>
+    <p>Location:Esoft Metro Campus, Gampaha   </p>
+    <p>Phone: +94762988032</p>
+</section>
+
+<footer>
+    &copy; 2025 Sasy Fashion. All rights reserved.
+</footer>
+
+</body>
+</html>
